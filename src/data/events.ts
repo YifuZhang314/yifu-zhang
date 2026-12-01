@@ -2,7 +2,7 @@ export interface AcademicEvent {
   title: string;
   shortName?: string;
   type: 'Conference' | 'Workshop';
-  status: 'Upcoming' | 'Attended';
+  status: 'Upcoming' | 'Past' | 'Attended';
   dateLabel: string;
   startDate: string;
   location: string;
@@ -15,7 +15,7 @@ export const academicEvents: readonly AcademicEvent[] = [
     title:
       '3rd Workshop on Gradient Flows for Sampling, Inference, and Learning',
     type: 'Workshop',
-    status: 'Upcoming',
+    status: 'Past',
     dateLabel: '23–25 November 2026',
     startDate: '2026-11-23',
     location: '170 Queen’s Gate, Imperial College London',
