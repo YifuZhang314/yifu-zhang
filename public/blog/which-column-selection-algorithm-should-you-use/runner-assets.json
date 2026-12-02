@@ -1,0 +1,13 @@
+{
+  "pyodide-lock.json": "pyodide-314.0.8/pyodide-lock.json.txt",
+  "pyodide.js": "pyodide-314.0.8/pyodide.js.txt",
+  "pyodide.asm.mjs": "pyodide-314.0.8/pyodide.asm.mjs.txt",
+  "pyodide.asm.wasm": "pyodide-314.0.8/pyodide.asm.wasm",
+  "python_stdlib.zip": "pyodide-314.0.8/python_stdlib.zip",
+  "numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl": "pyodide-314.0.8/numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+  "scipy-1.18.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl": "pyodide-314.0.8/scipy-1.18.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+  "dppy-0.3.3-py3-none-any.whl": "dppy-0.3.3-py3-none-any.whl",
+  "algorithms.py": "algorithms.py",
+  "matrix_utils.py": "matrix_utils.py",
+  "matrix-core.py": "matrix-core.py"
+}

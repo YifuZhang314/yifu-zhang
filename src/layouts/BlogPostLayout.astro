@@ -86,7 +86,11 @@ const articleJsonLd = {
         }
       </p>
       <h1>{post.data.title}</h1>
-      <p class="blog-post-deck">{post.data.description}</p>
+      {
+        post.data.showDescription !== false && (
+          <p class="blog-post-deck">{post.data.description}</p>
+        )
+      }
       {
         post.data.tags.length > 0 && (
           <ul class="tag-list" aria-label="Topics">

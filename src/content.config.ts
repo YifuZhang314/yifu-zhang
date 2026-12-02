@@ -10,6 +10,7 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string().min(1),
     description: z.string().min(1),
+    showDescription: z.boolean().optional(),
     published: z.coerce.date(),
     updated: z.coerce.date().optional(),
     externalUrl: z.url().optional(),

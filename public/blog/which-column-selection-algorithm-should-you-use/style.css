@@ -1,0 +1,451 @@
+.cssp-figure {
+  --cf-paper: var(--paper, #f4f0e7);
+  --cf-ink: var(--ink, #1d211f);
+  --cf-soft: var(--ink-soft, #505650);
+  --cf-line: var(--line, #cfc8bb);
+  --cf-accent: var(--accent, #163f5b);
+  --cf-sans: var(
+    --sans,
+    Inter,
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif
+  );
+  --cf-serif: var(
+    --serif,
+    'Iowan Old Style',
+    'Palatino Linotype',
+    Georgia,
+    serif
+  );
+  width: 100%;
+  max-width: 46rem;
+  margin-inline: 0;
+  padding: 0;
+  scroll-margin-top: 1rem;
+  color: var(--cf-ink);
+  background: transparent;
+  font: 400 0.9rem/1.45 var(--cf-sans);
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+.cssp-figure *,
+.cssp-figure *::before,
+.cssp-figure *::after {
+  box-sizing: border-box;
+}
+.cssp-figure figure,
+.cssp-figure p,
+.cssp-figure fieldset {
+  margin: 0;
+}
+.cssp-figure [hidden] {
+  display: none !important;
+}
+.cssp-figure .cssp-controls {
+  border-block: 1px solid var(--cf-line);
+  padding: 0.95rem 0 0.65rem;
+}
+.cssp-figure .cssp-primary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 2.5rem);
+  align-items: end;
+}
+.cssp-figure .cssp-field,
+.cssp-figure .cssp-methods legend {
+  display: block;
+  color: var(--cf-ink);
+  font-weight: 650;
+  font-size: 0.88rem;
+}
+.cssp-figure select,
+.cssp-figure button,
+.cssp-figure input {
+  font: inherit;
+  accent-color: var(--cf-accent);
+}
+.cssp-figure select {
+  display: block;
+  width: 100%;
+  min-height: 2.15rem;
+  margin-top: 0.24rem;
+  padding: 0.31rem 1.8rem 0.31rem 0.55rem;
+  border: 1px solid var(--cf-line);
+  border-radius: 2px;
+  color: var(--cf-ink);
+  background: var(--cf-paper)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23163f5b' stroke-width='1.4'/%3E%3C/svg%3E")
+    no-repeat right 0.6rem center;
+  font-weight: 500;
+  appearance: none;
+  cursor: pointer;
+}
+.cssp-figure :is(input, select, button, textarea, summary):focus-visible {
+  outline: 2px solid var(--cf-accent);
+  outline-offset: 3px;
+}
+.cssp-figure .cssp-slider label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+.cssp-figure .cssp-slider output {
+  color: var(--cf-accent);
+  font-weight: 750;
+}
+.cssp-figure .cssp-slider input {
+  display: block;
+  width: 100%;
+  height: 2.15rem;
+  padding: 0;
+  margin: 0.24rem 0 0;
+  cursor: pointer;
+}
+.cssp-figure .cssp-methods {
+  border: 0;
+  min-width: 0;
+  margin-block-start: 0.7rem;
+  padding: 0;
+}
+.cssp-figure .cssp-methods legend {
+  margin-bottom: 0.2rem;
+  padding: 0;
+}
+.cssp-figure #cssp-method-checks,
+.cssp-figure #cssp-file-methods,
+.cssp-figure .cssp-plot-options,
+.cssp-figure #cssp-metric-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.15rem 1rem;
+}
+.cssp-figure .method-choice,
+.cssp-figure .cssp-plot-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  min-height: 1.78rem;
+  font: 400 0.86rem/1.3 var(--cf-sans);
+  cursor: pointer;
+}
+.cssp-figure input[type='checkbox'] {
+  margin: 0;
+  width: 0.95rem;
+  height: 0.95rem;
+  flex: none;
+  cursor: pointer;
+}
+.cssp-figure .method-choice input {
+  accent-color: var(--series);
+}
+.cssp-figure .line-key {
+  display: inline-block;
+  flex: none;
+  height: 10px;
+}
+.cssp-figure .line-key svg {
+  display: block;
+  width: 18px;
+  height: 10px;
+}
+.cssp-figure .cssp-plot-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin: 1rem 0 0.5rem;
+}
+.cssp-figure #cssp-plot-title {
+  font: 600 1.17rem/1.3 var(--cf-serif);
+}
+.cssp-figure .cssp-switch {
+  display: flex;
+  flex: none;
+  border: 1px solid var(--cf-line);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.cssp-figure .cssp-switch button {
+  padding: 0.28rem 0.66rem;
+  border: 0;
+  border-radius: 0;
+  color: var(--cf-soft);
+  background: transparent;
+  font: 500 0.82rem/1.4 var(--cf-sans);
+  cursor: pointer;
+}
+.cssp-figure .cssp-switch button[aria-pressed='true'] {
+  background: var(--cf-accent);
+  color: var(--cf-paper);
+}
+.cssp-figure .cssp-switch button:focus-visible {
+  outline-offset: -3px;
+  outline: 2px solid currentColor;
+}
+.cssp-figure #cssp-plot-wrap {
+  position: relative;
+  min-width: 0;
+  height: clamp(15rem, 40vw, 18rem);
+}
+.cssp-figure #cssp-plot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.cssp-figure #cssp-tooltip {
+  position: absolute;
+  z-index: 1;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--cf-line);
+  border-radius: 2px;
+  background: var(--cf-paper);
+  color: var(--cf-ink);
+  box-shadow: 0 2px 8px #1d211f20;
+  font: 0.78rem/1.5 var(--cf-sans);
+  pointer-events: none;
+}
+.cssp-figure #cssp-tooltip span {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+.cssp-figure .cssp-plot-options {
+  margin: 0.3rem 0 0.5rem;
+}
+.cssp-figure .cssp-values {
+  padding: 0.45rem 0 0.8rem;
+  font-size: 0.86rem;
+}
+.cssp-figure #cssp-metric-chips {
+  margin-top: 0.3rem;
+  gap: 0.25rem 0.9rem;
+}
+.cssp-figure .metric-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--cf-soft);
+}
+.cssp-figure .metric-chip b {
+  color: var(--cf-ink);
+}
+@media (max-width: 425px) {
+  .cssp-figure .cssp-primary {
+    gap: 0.75rem;
+  }
+  .cssp-figure #cssp-method-checks {
+    column-gap: 0.7rem;
+  }
+  .cssp-figure #cssp-method-checks .line-key {
+    display: none;
+  }
+}
+.cssp-figure #cssp-error-scale-control {
+  gap: 0.45rem;
+}
+.cssp-figure #cssp-error-scale {
+  width: auto;
+  min-height: 1.8rem;
+  margin: 0;
+  padding-block: 0.15rem;
+}
+
+.cssp-figure .cssp-readout-controls,
+.cssp-figure .cssp-readout-controls label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.55rem;
+}
+.cssp-figure .cssp-readout-controls {
+  column-gap: 1rem;
+}
+.cssp-figure #cssp-size {
+  width: auto;
+  min-height: 1.8rem;
+  margin: 0;
+  padding-block: 0.15rem;
+}
+
+.cssp-file-panel {
+  margin: 1.2rem 0;
+  padding: 1rem 0;
+  border-block: 1px solid var(--cf-line);
+}
+.cssp-file-panel > summary {
+  width: fit-content;
+  color: var(--cf-accent);
+  font: 600 1.3rem/1.3 var(--cf-serif);
+  cursor: pointer;
+}
+.cssp-file-panel p,
+.cssp-file-panel .cssp-file-actions,
+.cssp-file-panel .cssp-file-detail {
+  margin: 0.65rem 0;
+}
+.cssp-file-panel p {
+  color: var(--cf-soft);
+  overflow-wrap: anywhere;
+}
+.cssp-file-panel p:empty {
+  margin: 0;
+}
+.cssp-file-panel .cssp-file-inputs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(7rem, 0.42fr);
+  align-items: end;
+  gap: 0.8rem 1.5rem;
+}
+.cssp-file-panel .cssp-file-inputs input {
+  width: 100%;
+  margin-top: 0.25rem;
+  color: var(--cf-ink);
+  font-weight: 400;
+}
+.cssp-file-panel .cssp-file-inputs input[type='number'],
+.cssp-file-panel input::file-selector-button,
+.cssp-file-panel button {
+  min-height: 2rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--cf-line);
+  border-radius: 2px;
+  background: var(--cf-paper);
+  color: var(--cf-ink);
+  font: inherit;
+}
+.cssp-file-panel .cssp-file-inputs input[type='number'] {
+  display: block;
+}
+.cssp-file-panel input::file-selector-button,
+.cssp-file-panel button,
+.cssp-file-panel .cssp-file-detail summary {
+  cursor: pointer;
+}
+.cssp-file-panel input::file-selector-button {
+  margin-right: 0.45rem;
+}
+.cssp-file-panel #cssp-file-run {
+  border-color: var(--cf-accent);
+  background: var(--cf-accent);
+  color: var(--cf-paper);
+}
+.cssp-file-panel button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.cssp-file-panel #cssp-file-results {
+  margin: 0.9rem 0;
+}
+.cssp-file-panel .cssp-file-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font: inherit;
+  line-height: 1.35;
+}
+.cssp-file-panel .cssp-file-table caption {
+  margin: 0 0 0.45rem;
+  text-align: left;
+  color: var(--cf-soft);
+  font-size: 0.84rem;
+}
+.cssp-file-panel .cssp-file-table :is(th, td) {
+  padding: 0.5rem 0.35rem;
+  border-bottom: 1px solid var(--cf-line);
+  text-align: right;
+  vertical-align: middle;
+}
+.cssp-file-panel .cssp-file-table th:first-child {
+  text-align: left;
+}
+.cssp-file-panel .cssp-file-table td {
+  white-space: nowrap;
+  --bar-tint: color-mix(in srgb, var(--cf-accent) 16%, transparent);
+  background-image: linear-gradient(var(--bar-tint), var(--bar-tint));
+  background-size: var(--bar-width, 0%) 100%;
+  background-position: left center;
+  background-repeat: no-repeat;
+  background-origin: content-box;
+  background-clip: content-box;
+}
+.cssp-file-panel .cssp-file-table td:last-child {
+  --bar-tint: color-mix(in srgb, #277568 19%, transparent);
+}
+.cssp-file-panel .cssp-file-table label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--cf-ink);
+  font-weight: 500;
+  cursor: pointer;
+}
+.cssp-file-panel .cssp-file-table input {
+  margin: 0;
+}
+.cssp-file-panel .cssp-file-winners {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.2rem 0.9rem;
+  margin: 0.8rem 0;
+}
+.cssp-file-panel .cssp-file-winners dt {
+  font-weight: 650;
+}
+.cssp-file-panel .cssp-file-winners dd {
+  margin: 0;
+}
+.cssp-file-panel .cssp-file-inspect {
+  margin: 0.8rem 0;
+}
+.cssp-file-panel pre {
+  max-width: 100%;
+  max-height: 14rem;
+  overflow: auto;
+  margin: 0.35rem 0 0.5rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--cf-line);
+  border-radius: 2px;
+  color: var(--cf-ink);
+  background: var(--cf-paper);
+  font:
+    0.82rem/1.5 ui-monospace,
+    Menlo,
+    Consolas,
+    monospace;
+}
+.cssp-file-panel pre:focus-visible {
+  outline: 2px solid var(--cf-accent);
+  outline-offset: 2px;
+}
+.cssp-file-panel #cssp-file-pivots {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cssp-file-panel .cssp-file-detail summary {
+  width: fit-content;
+  color: var(--cf-accent);
+  font-weight: 650;
+}
+.cssp-file-panel #cssp-file-copy-status {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--cf-soft);
+}
+@media (max-width: 425px) {
+  .cssp-file-panel .cssp-file-inputs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cssp-file-panel .cssp-file-inputs input[type='number'] {
+    max-width: 7rem;
+  }
+  .cssp-file-panel .cssp-file-table {
+    font-size: 0.8rem;
+  }
+}
