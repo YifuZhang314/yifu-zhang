@@ -1,0 +1,14 @@
+Unmodified Pyodide 314.0.8 runtime and packages
+Distribution: https://cdn.jsdelivr.net/pyodide/v314.0.8/full/
+Source: https://github.com/pyodide/pyodide/tree/314.0.8
+Python: https://github.com/python/cpython/tree/v3.14.2
+NumPy: https://github.com/numpy/numpy/tree/v2.4.6
+SciPy: https://github.com/scipy/scipy/tree/v1.18.0
+
+Pyodide is distributed under the enclosed Mozilla Public License 2.0.
+CPython's license is enclosed as Python-LICENSE. The NumPy and SciPy wheels
+include their own licenses and bundled third-party license notices in .dist-info.
+
+The two JavaScript files and the lockfile are served as .txt assets. The worker
+loads their original bytes. This keeps site formatters and type checkers from
+processing third-party runtime source.
